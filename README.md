@@ -1,0 +1,6 @@
+## Summary:
+- Core concept: System design and UML is a huge skill to be comfortable with, especially in the age of AI. Although AI can write code, it is up to us to make sure that the design looks right and isn't overcomplicated (as AI usually overcomplicates system design).
+- Where students are most likely to struggle: Figuring out what classes to use and relationship between the classes
+- Where AI was helpful vs misleading: AI is helpful in implementing individual class methods and adding attributes once the system design is solidified and it is useful for brainstorming system design ideas. However, it is misleading in providing the system design by itself because it overcomplicates it, adds unncessary classes (for example Menu and MenuManager but MenuManager is redundant), and overuses inheritance when composition is needed.
+- One way they would guide a student without giving the answer: To help the student identify that they need composition instead of inheritance - Do we normally say that a specific Food item is a menu? How do food items relate to menus?
+"""
